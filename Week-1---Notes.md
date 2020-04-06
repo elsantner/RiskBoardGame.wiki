@@ -17,6 +17,6 @@ Todo:
 * Product Backlog füllen
 * Ersten Sprint starten
 
- - Stories schätzen
+ - Stories schätzen (von 1-17 und 22)
  - Sprint Ziel definieren
  - Stories zuordnen/Tasks ableiten
