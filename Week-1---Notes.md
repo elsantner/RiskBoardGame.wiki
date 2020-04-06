@@ -14,8 +14,8 @@ Jeweils 1 Stellvertreter:
 * Dokumentation: @elsantner
 
 Todo:
-* Product Backlog füllen
-* Ersten Sprint starten
+* Product Backlog füllen - OK
+* Ersten Sprint starten - OK
 
  - Stories schätzen (von 1-17 und 22)
  - Prio zuordnen (Prio 1 -2 -3)
