@@ -9,7 +9,7 @@
 | 7 | Als Spieler möchte ich zu Beginn meines Zugs meine neuen Einheiten platzieren. | - | - | |
 | 8 | Als Spieler möchte ich meinen Zug beenden können. | - | - | Da komplexe Zugmechanik |
 | 9 | Als Spieler möchte ich am Ende meines Zugs Einheiten zwischen eigenen Territorien verschieben können. | - | - | |
-| 10 | Als Spieler möchte ich zu Beginn meines Zugs ein volles Karten-Set eintauschen können. | - | - | Achtung: Bonus-Einheiten falls Karte von eigenem Territorium --> automatisch auf diesem platzieren |
+| 10 | Als Spieler möchte ich zu Beginn meines Zugs ein volles Karten-Set eintauschen können. | Referenz story: 20 | - | Achtung: Bonus-Einheiten falls Karte von eigenem Territorium --> automatisch auf diesem platzieren |
 | 11 | Als Spieler möchte ich jederzeit während des Spiels meine Karten(-Sets) einsehen können. | - | - | evtl. in eigenem Overlay-Menü? |
 | 12 | Als Spieler möchte ich während meines Zugs feindliche Territorien angreifen. | - | - |mit pop-up? |
 | 13 | Als Angreifer oder Verteidiger möchte ich mit der von mir gewählten Würfelanzahl würfeln können. | - | - | Achtung: Anforderungen für Würfelanzahl betrachten |
