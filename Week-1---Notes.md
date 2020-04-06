@@ -18,5 +18,6 @@ Todo:
 * Ersten Sprint starten
 
  - Stories schätzen (von 1-17 und 22)
+ - Prio zuordnen (Prio 1 -2 -3)
  - Sprint Ziel definieren
  - Stories zuordnen/Tasks ableiten
