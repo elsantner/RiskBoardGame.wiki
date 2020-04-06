@@ -16,6 +16,7 @@ Jeweils 1 Stellvertreter:
 Todo:
 * Product Backlog füllen
 * Ersten Sprint starten
-Stories schätzen
-Sprint Ziel definieren
-Stories zuordnen/Tasks ableiten
+
+ - Stories schätzen
+ - Sprint Ziel definieren
+ - Stories zuordnen/Tasks ableiten
